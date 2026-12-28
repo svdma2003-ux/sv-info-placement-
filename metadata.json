@@ -1,0 +1,6 @@
+{
+  "name": "SV InfoTech Placement CRM",
+  "description": "Placement management CRM for SV InfoTech to manage students, dynamic courses, companies, job vacancies, resume sharing, interviews, HR follow-ups, and placement reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
